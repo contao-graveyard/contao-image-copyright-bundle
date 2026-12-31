@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This is an unofficial fork of [Tastaturberuf/contao-image-copyright-bundle](https://github.com/Tastaturberuf/contao-image-copyright-bundle), which is archived.**
+> It is not affiliated with, maintained by or supported by Tastaturberuf.
+
 # Contao Image Copyright Bundle :framed_picture:
 
 > [!NOTE]
@@ -36,14 +40,14 @@ You can add the copyright notice directly to the image in the file manager.
 ### via Composer
 
 ```
-composer require tastaturberuf/contao-image-copyright-bundle
+composer require contao-graveyard/contao-image-copyright-bundle
 ```
 
 ### via Contao Manager
 
-search for `tastaturberuf/contao-image-copyright-bundle`
+search for `contao-graveyard/contao-image-copyright-bundle`
 
-➡ [Link to the Contao Extension Repository](https://extensions.contao.org/?p=tastaturberuf%2Fcontao-image-copyright-bundle)
+➡ [Link to the Contao Extension Repository](https://extensions.contao.org/?p=contao-graveyard%2Fcontao-image-copyright-bundle)
 
 ## Translations
 
